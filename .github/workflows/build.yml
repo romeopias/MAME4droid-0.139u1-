@@ -20,9 +20,12 @@ jobs:
 
       - name: Setup Android SDK
         uses: android-actions/setup-android@v3
+        with:
+          packages: ''
 
-      - name: Install NDK
-        run: sdkmanager "ndk;21.3.6528147"
+      - name: Install SDK packages and NDK
+        run: |
+          sdkmanager "platform-tools" "platforms;android-33" "build-tools;33.0.2" "ndk;21.3.6528147"
 
       - name: Build APK
         run: chmod +x gradlew && ./gradlew assembleDebug
