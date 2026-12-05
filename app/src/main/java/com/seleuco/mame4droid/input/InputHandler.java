@@ -1221,9 +1221,9 @@ public class InputHandler implements OnTouchListener, OnKeyListener, IController
                 return B_VALUE;
 
             case 4:
-                return E_VALUE;
+                return A_VALUE | C_VALUE;
             case 5:
-                return F_VALUE;
+                return A_VALUE | B_VALUE | C_VALUE | D_VALUE;
             case 6:
                 return EXIT_VALUE;
             case 7:
